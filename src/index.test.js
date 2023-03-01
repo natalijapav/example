@@ -1,7 +1,7 @@
 const printHelloWorld = require("./index.js");
 
 describe("printHelloWorld", () => {
-  test("should to print `Hello, World!` to the console", () => {
+  test("should print `Hello, World!` to the console", () => {
     const consoleSpy = jest.spyOn(console, "log").mockImplementation(() => {});
 
     printHelloWorld();
