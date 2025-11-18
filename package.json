@@ -22,7 +22,7 @@
     "jest": "^28.0.2",
     "jest-xunit": "^1.0.11",
     "jsdom": "^19.0.0",
-    "live-server": "^1.2.2"
+    "live-server": "^1.2.0"
   },
   "dependencies": {
     "jest-junit": "^13.2.0"
